@@ -40,7 +40,7 @@ const experiences = [
     period: "Jul 2025 - Mar 2026",
     bullets: [
       "Owned the research pipeline end to end: technical reports, outreach, and new deal flow.",
-      "Grew research distribution to 1,000+ Substack subscribers and 15,000+ Twitter followers.",
+      "Wrote targeted content for an audience of 1,000+ Substack subscribers and 15,000+ Twitter followers.",
       "Led analysis for Qiro’s mainnet launch and asset onboarding for tokenized private credit and RWAs.",
     ],
   },
@@ -54,7 +54,7 @@ const experiences = [
     ],
   },
   {
-    role: "Finance Researcher",
+    role: "Research Intern",
     company: "Levitate Labs (VC)",
     period: "Dec 2024 - Feb 2025",
     bullets: [
