@@ -93,11 +93,6 @@ const software: Project[] = [
     desc: "Note-taking app with active context and ambient discovery, packaged with the Qwen 4B model.",
   },
   {
-    name: "Prompt-cache benchmark",
-    status: "Done",
-    desc: "Predicted, then measured, when prompt caching breaks across 8 open models, on hosted APIs and on rented GPUs running SGLang; 16 of 22 predictions held.",
-  },
-  {
     name: "AI Agent for Smart Contract Auditing",
     status: "In Progress",
     desc: "LoRA model for contract vulnerability detection, trained on Trail of Bits’ security data.",
