@@ -105,7 +105,7 @@ const software: Project[] = [
   },
   {
     name: "Bettr",
-    status: "In Progress",
+    status: "Disbanded",
     desc: "AI cold-email engine: researches each lead, drafts outreach with Claude, and manages replies through a quota-aware scheduler.",
   },
 ];
