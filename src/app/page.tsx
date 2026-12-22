@@ -75,7 +75,28 @@ const experiences = [
 type Project = { name: string; status: string; desc: string; href?: string };
 
 const software: Project[] = [
-  { name: "Menso", status: "WIP", desc: "Details soon." },
+  {
+    name: "Mercurial",
+    status: "Built",
+    desc: "Faster inference for AI agents: patches to the SGLang engine for one agent on one GPU. On held-back agent sessions it wrote a standard reply 1.12x as fast as the strongest public SGLang setup tested, by trimming GPU kernels and scheduling waits.",
+  },
+  {
+    name: "Stranded Capacity",
+    status: "Live",
+    href: "https://stranded-capacity.site",
+    desc: "Strategy game on running a GPU data centre through two AI waves: power, chip generations, debt and contracts. 5,000+ unique visits; published with Hyperbolic as partner.",
+  },
+  {
+    name: "Menso",
+    status: "Reworking",
+    href: "https://menso-app.vercel.app",
+    desc: "Note-taking app with active context and ambient discovery, packaged with the Qwen 4B model.",
+  },
+  {
+    name: "Prompt-cache benchmark",
+    status: "Done",
+    desc: "Predicted, then measured, when prompt caching breaks across 8 open models, on hosted APIs and on rented GPUs running SGLang; 16 of 22 predictions held.",
+  },
   {
     name: "AI Agent for Smart Contract Auditing",
     status: "In Progress",
